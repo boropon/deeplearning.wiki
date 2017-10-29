@@ -10,5 +10,5 @@
 [->有志による翻訳](http://biz-and-deep.hatenablog.com/entry/2017/05/05/012254)
 
 #### 4. TensorFlowによるディープなMNIST
-[Deep MNIST for Experts](https://www.tensorflow.org/get_started/mnist/pros)
+[Deep MNIST for Experts](https://www.tensorflow.org/get_started/mnist/pros)  
 [->有志による翻訳](https://qiita.com/uramonk/items/fa9cf1f27bb9387a8c3b)
