@@ -1,1 +1,1 @@
-Welcome to the deeplearning wiki!
+ディープラーニング関連のメモを書き溜めていく。
