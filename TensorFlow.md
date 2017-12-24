@@ -14,4 +14,4 @@
 #### 4. TensorFlowによるディープなMNIST
 [Deep MNIST for Experts](https://www.tensorflow.org/get_started/mnist/pros)  
 [　　->有志による翻訳](https://qiita.com/uramonk/items/fa9cf1f27bb9387a8c3b)  
-サンプルコード
+[サンプルコード](https://github.com/boropon/deeplearning/blob/07aee5a7177be35c453b06aee3f18d3d20c9dd6b/framework/tensorflow/sample/deep_mnist_for_experts.py)
