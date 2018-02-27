@@ -5,10 +5,22 @@
 　　再読み込みボタンを押して、拡張機能を有効にする。  
 ### 3. （必要に応じて）Pythonのインストール  
 　　https://www.python.org/downloads/  
-　　Pythonとpipのインストールディレクトリにパスを通す。
+　　Pythonとpipのインストールディレクトリにパスを通す。（インストーラに設定させることも可能）  
+　　機械学習用のマシンに入っているPythonが3.5.2なので、3.5.2が無難。  
+　　必ず64bit用をインストールする。（Tensorflowが64bitにしか対応していない。）
 ### 4. （必要に応じて）PyLintのインストール
 　　ターミナルから以下のコマンドを実行する。  
-　　`> pip install pylint`  
+　　> pip install pylint  
 ### 5. Python拡張機能とPython, pylintの関連付け  
 　　コマンドパレットを開く->Pythonインタプリターを選択->3.でインストールしたPythonを選択する。  
 　　コマンドパレットを開く->Select Linter->4.でインストールしたpylintを選択する。  
+### 6. その他必要なライブラリのインストール  
+　　tensorflow等をpipでインストールする。  
+　　> pip install tensorflow  
+　　> pip install matplotlib  
+　　> pip install h5py  
+　　> pip install pillow  
+　　> pip install scipy  
+### 7. その他情報
+　　デバッグ実行時の設定（launch.json）  
+　　https://qiita.com/bigengelt/items/780440a146e6a3bdffd4  
