@@ -11,16 +11,19 @@
 ### 4. （必要に応じて）PyLintのインストール
 　　ターミナルから以下のコマンドを実行する。  
 　　> pip install pylint  
-### 5. Python拡張機能とPython, pylintの関連付け  
+### 5. （必要に応じて）フォーマッタのインストール  
+　　ターミナルから以下のコマンドを実行する。  
+　　> pip install autopep8  
+### 6. Python拡張機能とPython, pylintの関連付け  
 　　コマンドパレットを開く->Pythonインタプリターを選択->3.でインストールしたPythonを選択する。  
 　　コマンドパレットを開く->Select Linter->4.でインストールしたpylintを選択する。  
-### 6. その他必要なライブラリのインストール  
+### 7. その他必要なライブラリのインストール  
 　　tensorflow等をpipでインストールする。  
 　　> pip install tensorflow  
 　　> pip install matplotlib  
 　　> pip install h5py  
 　　> pip install pillow  
 　　> pip install scipy  
-### 7. その他情報
+### 8. その他情報
 　　デバッグ実行時の設定（launch.json）  
 　　https://qiita.com/bigengelt/items/780440a146e6a3bdffd4  
